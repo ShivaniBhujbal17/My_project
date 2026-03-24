@@ -1,0 +1,80 @@
+
+/* ===============================
+   MAIN LAYOUT
+================================= */
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background-color: #f4f6f9;
+  overflow: hidden;
+}
+
+/* ===============================
+   SIDEBAR
+================================= */
+.sidebar {
+ 
+  height: 100vh;
+  background-color: #1e293b;
+  color: #ffffff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sidebar links */
+.sidebar a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin: 10px 0;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #ffffff;
+}
+
+/* ===============================
+   MAIN CONTENT WRAPPER
+================================= */
+.main-content-wrapper {
+  margin-left: 95px;   /* match sidebar width */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+/* ===============================
+   HEADER
+================================= */
+.header {
+  height: 50px;
+  position: fixed;
+  top: 0;
+  left: 95px;   /* match sidebar width */
+  right: 0;
+  z-index: 1000;
+}
+
+
+
+/* ===============================
+   MAIN CONTAINER
+================================= */
+.main-container {
+  margin-top: 50px;
+  padding: 30px;
+
+  min-height: calc(100vh - 50px);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;   /* better for dashboard */
+}
